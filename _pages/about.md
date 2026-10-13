@@ -74,8 +74,17 @@ Ruiqi Liu, Yi Han, Boyi Sun, Houxin He, **Yuxuan Zhou**, Yan Wang
 
 ### Others
 
+- **Preprint 2026** &nbsp; [When Seeing Is Not Believing: A Benchmark for Search-Grounded Video Misinformation Detection](https://arxiv.org/pdf/2606.04098)  
+Tao Yu, Yujia Yang, Shenghua Chai, …, **Yuxuan Zhou**, …
+  - Verifying manipulated videos by searching the open web for related footage instead of inspecting the video alone.
+
+- **Preprint 2026** &nbsp; [Omni-DeepSearch: A Benchmark for Audio-Driven Omni-Modal Deep Search](https://arxiv.org/pdf/2605.08762)  
+Tao Yu, Yiming Ding, Shenghua Chai, …, **Yuxuan Zhou**, …
+  - Starting from audio to search for evidence across text, images, and video.
+
 - **TMLR 2025** &nbsp; [BrowserAgent: Building Web Agents with Human-Inspired Web Browsing Actions](https://arxiv.org/abs/2510.10666)  
-Tao Yu, Zhengbo Zhang, Zhiheng Lyu, Junhao Gong, Hongzhu Yi, Xinming Wang, **Yuxuan Zhou**, Jiabing Yang, Ping Nie, Yan Huang, Wenhu Chen
+Tao Yu, Zhengbo Zhang, Zhiheng Lyu, …, **Yuxuan Zhou**, …
+  - Web agents that solve tasks through human-like browser actions on raw web pages.
 
 # 💻 Experience
 - *2026.06 - 2026.08*, <a href="https://hunyuan.tencent.com/" target="_blank">**Tencent Hunyuan**</a>, Foundation Model Department, China — foundation model safety and alignment.
