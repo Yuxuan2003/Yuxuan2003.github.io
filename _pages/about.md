@@ -31,7 +31,7 @@ I have worked on these problems at <a href="https://www.bytedance.com/" target="
 
 **Safety & Alignment of Foundation Models.** As models gain tools and autonomy, the cost of misalignment grows with them. I probe where alignment fails — through automated red-teaming and jailbreaking of multimodal models — and repair it with RL-based post-training that treats safety and capability as a joint objective rather than a trade-off.
 
-**AI-Generated Content Detection.** Detectors that hold up against unseen forgeries in the real world. To close the benchmark-to-deployment gap, we use generative models to synthesize forgery types and corruptions missing from public data, so detectors learn artifacts that transfer rather than dataset-specific shortcuts. I lead a team building a deployed platform with <a href="https://www.km-e.cn/imagedetection" target="_blank">KME</a>, serving insurance and forensic clients.
+**AI-Generated Content Detection.** Detectors that hold up against unseen forgeries in the real world. To close the benchmark-to-deployment gap, we use generative models to synthesize forgery types and corruptions missing from public data, so detectors learn artifacts that transfer rather than dataset-specific shortcuts. I lead a team building a deployed detection platform for the anti-fraud program of the Yunnan Provincial Public Security Department.
 
 # 🔥 News
 - *2026.08*: &nbsp;🎉 Four papers were accepted by **EMNLP 2026** (2 Main, 2 Findings), including one in the Main Conference as first author!
