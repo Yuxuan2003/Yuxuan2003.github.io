@@ -34,6 +34,7 @@ I have worked on these problems at <a href="https://www.bytedance.com/" target="
 **AI-Generated Content Detection.** Detectors that hold up against unseen forgeries in the real world. To close the benchmark-to-deployment gap, we use generative models to synthesize forgery types and corruptions missing from public data, so detectors learn artifacts that transfer rather than dataset-specific shortcuts. I lead a team building a deployed detection platform for the anti-fraud program of the Yunnan Provincial Public Security Department.
 
 # 🔥 News
+- *2026.11*: &nbsp;📄 Tencent Hunyuan open-sourced its new model, alongside the first safety evaluation <a href="https://hy.tencent.ai/Hy4_system_card.pdf" target="_blank">system card</a> released for a Chinese foundation model. Glad to be part of the Hunyuan alignment team.
 - *2026.08*: &nbsp;🎉 Four papers were accepted by **EMNLP 2026** (2 Main, 2 Findings), including one in the Main Conference as first author!
 - *2026.06*: &nbsp;🎖 I joined the Foundation Model Department at **Tencent Hunyuan** as a research intern, working on foundation model safety and alignment.
 - *2025.12*: &nbsp;🎉 One paper on AI-generated image detection was accepted by **ICASSP 2026**!
@@ -87,7 +88,7 @@ Tao Yu, Zhengbo Zhang, Zhiheng Lyu, …, **Yuxuan Zhou**, …
   - Web agents that solve tasks through human-like browser actions on raw web pages.
 
 # 💻 Experience
-- *2026.06 - 2026.08*, <a href="https://hunyuan.tencent.com/" target="_blank">**Tencent Hunyuan**</a>, Foundation Model Department, China — foundation model safety and alignment.
+- *2026.06 - Now*, <a href="https://hunyuan.tencent.com/" target="_blank">**Tencent Hunyuan**</a>, Foundation Model Department, China — foundation model safety and alignment.
 - *2025 - 2026*, <a href="https://www.bytedance.com/" target="_blank">**ByteDance**</a>, Flow Security, China — mentored by <a href="https://scholar.google.com/citations?user=wBH_Q1gAAAAJ&hl=zh-CN" target="_blank">Yang Bai</a>.
 
 # 📖 Education
